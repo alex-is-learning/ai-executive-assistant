@@ -1,0 +1,66 @@
+{
+  "principal": "principal",
+  "updated": "2026-01-15",
+  "next_n": 4,
+  "items": [
+    {
+      "id": "northwind-energy-bounced-dd",
+      "n": 1,
+      "ledger": "money",
+      "title": "Northwind Energy direct debit bounced",
+      "status": "open",
+      "source": "search: from:northwind-energy OR subject:Northwind",
+      "amount": "EUR 53.39 (unpaid)",
+      "due": "2026-01-31",
+      "last_touch": "2026-01-15",
+      "history": [
+        {
+          "date": "2026-01-08",
+          "note": "direct debit bounced, invoice INV-0001, payment deadline 31 Jan"
+        },
+        {
+          "date": "2026-01-15",
+          "note": "reminder received; still unpaid, deadline unchanged"
+        }
+      ]
+    },
+    {
+      "id": "dentist-first-appointment",
+      "n": 2,
+      "ledger": "deadlines",
+      "title": "Book the first dental appointment",
+      "status": "waiting-on-her",
+      "source": "search: subject:appointment from:clinic",
+      "amount": "EUR 135",
+      "due": "",
+      "last_touch": "2026-01-14",
+      "history": [
+        {
+          "date": "2026-01-14",
+          "note": "clinic sent available slots, earliest 6 Mar — no reply yet"
+        }
+      ]
+    },
+    {
+      "id": "acme-collab-enquiry",
+      "n": 3,
+      "ledger": "commitments",
+      "title": "Acme Corp asked for a media kit and rates",
+      "status": "waiting-on-her",
+      "source": "search: from:acme.example subject:collab",
+      "amount": "",
+      "due": "",
+      "last_touch": "2026-01-12",
+      "history": [
+        {
+          "date": "2026-01-10",
+          "note": "initial enquiry, asked for media kit + rates"
+        },
+        {
+          "date": "2026-01-12",
+          "note": "first follow-up from them, still unanswered"
+        }
+      ]
+    }
+  ]
+}

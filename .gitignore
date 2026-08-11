@@ -1,0 +1,18 @@
+.DS_Store
+
+# Ephemeral run markers.
+state/
+
+# Real data. The whole point of this repo's layout: the live ledger, the daily
+# briefs, and the run log all contain the principal's private information (and
+# third parties' — senders, amounts, references). None of it is ever committed.
+# Committed examples live in examples/ and are entirely invented.
+ledger.json
+briefs/*
+!briefs/.gitkeep
+runs.log
+
+# Local config overrides, if you keep your real principal/MCP names out of git.
+config.local.sh
+__pycache__/
+*.pyc
